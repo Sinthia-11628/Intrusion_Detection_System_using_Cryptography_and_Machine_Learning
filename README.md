@@ -5,20 +5,20 @@ This repository contains an end-to-end Machine Learning pipeline and a web-based
 
 ## 🚀 Project Overview
 
-- **Data Source**: UNSW-NB15 Dataset (consisting of raw network connection logs, event classifications, and ground truth files).
-- **Data Engine**: Processed 2.5 million+ records, handled missing values, corrected feature alignments, and extracted critical communication indicators.
-- **Feature Engineering & Selection**: Implemented Random Forest feature selection to isolate the top 10 most impactful features from the raw input to minimize training footprints and latency.
-- **Optimized Model**: Trained a tuned **Gradient Boosting Classifier** achieving an outstanding **F1-Score (~0.87)** and **AUC-ROC (~0.97)** on the test set with no data leakage.
-- **Interactive Interface**: Powered by **Gradio**, providing security analysts with live predictions, confidence levels, rule-based traffic anomaly classifications, and preset demo behaviors (Normal vs Attack scenarios).
+- Data Source: UNSW-NB15 Dataset (consisting of raw network connection logs, event classifications, and ground truth files).
+- Data Engine: Processed 2.5 million+ records, handled missing values, corrected feature alignments, and extracted critical communication indicators.
+- Feature Engineering & Selection: Implemented Random Forest feature selection to isolate the top 10 most impactful features from the raw input to minimize training footprints and latency.
+- Optimized Model: Trained a tuned Gradient Boosting Classifier achieving an outstanding F1-Score (~0.87) and AUC-ROC (~0.97) on the test set with no data leakage.
+- Interactive Interface: Powered by Gradio, providing security analysts with live predictions, confidence levels, rule-based traffic anomaly classifications, and preset demo behaviors (Normal vs Attack scenarios).
 
 ## 🛠️ Tech Stack
 
-- **Python 3.x**
-- **Machine Learning**: `scikit-learn`, `xgboost`, `lightgbm`, `optuna`
-- **Data Processing**: `pandas`, `numpy`
-- **Interface**: `gradio`
-- **Serialization**: `joblib`
-- **Visualization**: `matplotlib`, `seaborn`
+- Python 3.13
+- Machine Learning: `scikit-learn`, `xgboost`, `lightgbm`, `optuna`
+- Data Processing: `pandas`, `numpy`
+- Interface: `gradio`
+- Serialization: `joblib`
+- Visualization: `matplotlib`, `seaborn`
 
 ## 📁 Key Files
 - `UNSW_NB15_Merged_Labeled.csv` - The consolidated dataset featuring corrected labels.
@@ -30,7 +30,7 @@ This repository contains an end-to-end Machine Learning pipeline and a web-based
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/your-username/unsw-nb15-ids.git
+git clone https://github.com/Sinthia-11628/Intrusion_Detection_System_using_Cryptography_and_Machine_Learning
 cd unsw-nb15-ids
 pip install -r requirements.txt
 ```
@@ -43,10 +43,10 @@ pip install pandas numpy scikit-learn joblib gradio matplotlib seaborn
 ## 🖥️ Running the Gradio Web App
 To initiate the local server and start testing network logs for anomalies, run:
 ```python
-# Run inside your python environment or Colab notebook cell
+# Run inside your Python environment or Colab notebook cell
 python app.py
 ```
-Once launched, navigate to the local host URL or use the generated public share link provided in the console to inspect incoming packet streams.
+Once launched, navigate to the localhost URL or use the generated public share link provided in the console to inspect incoming packet streams.
 
 ## 📊 Model Evaluation Summary
 | Model | Accuracy | Precision | Recall | F1-Score | AUC-ROC | MCC |
